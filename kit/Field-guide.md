@@ -11,7 +11,7 @@ Use the start date to calculate checkpoints only after it is supplied. These are
 | Day 90 | Advance credible opportunities to the next purchasing milestone and close work where timing permits. | Credited results versus plan, next-period gap, forecast risks and one tested lesson another seller can use. |
 
 ## First meetings
-For Chris, establish the crediting event and period, what success looks like at each checkpoint, accounts and revenue Peter inherits, which pursuits deserve time immediately and how to obtain help. Ask delivery what a useful first scope contains. Ask the AWS relationship owner where a joint introduction could resolve a specific customer problem. Translate answers into actions before asking for more research.
+For the manager, establish the crediting event and period, what success looks like at each checkpoint, accounts and revenue Peter inherits, which pursuits deserve time immediately and how to obtain help. Ask delivery what a useful first scope contains. Ask the AWS relationship owner where a joint introduction could resolve a specific customer problem. Translate answers into actions before asking for more research.
 
 ## Choose the right work
 

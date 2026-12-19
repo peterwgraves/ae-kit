@@ -11,7 +11,7 @@ Use the employer-approved Claude workspace and permitted content. Check for exis
 
 Start a chat with this exact message.
 
-> Start my first day. I have no confirmed targets yet. Give me five questions for Chris that will change how I spend my first week, one question for delivery and one for the AWS relationship owner. Then give me the two actions I can take today without waiting for answers.
+> Start my first day. I have no confirmed targets yet. Give me five questions for my manager that will change how I spend my first week, one question for delivery and one for the AWS relationship owner. Then give me the two actions I can take today without waiting for answers.
 
 After that conversation, paste approved notes with “Debrief and draft my first Current state.” Check the draft and save it as Current-state.md in project knowledge. Use Current-state-template.md if you prefer. Replace the prior version whenever decisions change. Keep only one current copy. For a quick update you can paste the latest state into the next chat. The CRM remains the account and forecast record. Keep working context to short references, decisions and lessons.
 
