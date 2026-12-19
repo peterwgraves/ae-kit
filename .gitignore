@@ -1,0 +1,2 @@
+# Private handoffs name the employer and local paths; never publish them.
+HANDOFF-*.md
