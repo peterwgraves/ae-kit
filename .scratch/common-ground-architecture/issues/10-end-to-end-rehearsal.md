@@ -1,6 +1,7 @@
 # Rehearse the existing Kit on synthetic information
 
 Type: task
+Status: claimed
 Blocked by: none
 Bears on day one: R
 
